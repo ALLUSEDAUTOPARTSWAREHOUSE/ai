@@ -1,6 +1,7 @@
 import '../global.css';
 import '@/lib/geistdocs/site-url-warning';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { Footer } from '@vercel/geistdocs/footer';
 import { Navbar } from '@vercel/geistdocs/navbar';
 import type { Metadata, Viewport } from 'next';
@@ -57,6 +58,7 @@ const RootLayout = async ({ children }: LayoutProps<'/[lang]'>) => {
           {children}
           <Footer />
           <Analytics />
+          <SpeedInsights />
         </DocsProvider>
       </body>
     </html>
